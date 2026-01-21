@@ -1,0 +1,76 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["Hi", "Hello", "Hey"],
+      "responses": ["Hello! I'm your Python Interview Trainer 🤖"]
+    },
+    {
+      "tag": "python_definition",
+      "patterns": [
+        "What is python",
+        "Define python",
+        "Explain python language"
+      ],
+      "responses": [
+        "Python is a high-level, interpreted, object-oriented programming language known for simplicity and readability."
+      ]
+    },
+    {
+      "tag": "list_vs_tuple",
+      "patterns": [
+        "Difference between list and tuple",
+        "List vs tuple in python",
+        "Compare list and tuple"
+      ],
+      "responses": [
+        "Lists are mutable and use square brackets [], while tuples are immutable and use parentheses ()."
+      ]
+    },
+    {
+      "tag": "oops_python",
+      "patterns": [
+        "Explain OOPS in python",
+        "What is object oriented programming in python"
+      ],
+      "responses": [
+        "OOPS in Python includes concepts like class, object, inheritance, polymorphism, encapsulation, and abstraction."
+      ]
+    },
+    {
+      "tag": "decorators",
+      "patterns": [
+        "What are decorators in python",
+        "Explain decorators"
+      ],
+      "responses": [
+        "Decorators are functions that modify the behavior of another function without changing its code."
+      ]
+    },
+    {
+      "tag": "exception_handling",
+      "patterns": [
+        "Explain exception handling in python",
+        "What is try except"
+      ],
+      "responses": [
+        "Exception handling in Python uses try, except, else, and finally blocks to handle runtime errors."
+      ]
+    },
+    {
+      "tag": "lambda",
+      "patterns": [
+        "What is lambda function",
+        "Explain lambda"
+      ],
+      "responses": [
+        "A lambda function is an anonymous function written using the lambda keyword, typically for short operations."
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["Bye", "Exit"],
+      "responses": ["All the best for your interview! 🚀"]
+    }
+  ]
+}
